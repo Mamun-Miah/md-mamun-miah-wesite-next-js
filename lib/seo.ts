@@ -47,9 +47,9 @@ export const pages = {
   },
   books: {
     path: '/books',
-    title: `JavaScript OOP & Rust Books in Bangla | ${SITE_NAME}`,
-    description: 'Read two free programming books in Bangla: a JavaScript OOP guide with code examples and exercises, and a Rust book translation covering ownership and borrowing.',
-    image: shareCard('books', 'Free programming books in Bangla: JavaScript OOP and Rust'),
+    title: `JavaScript, TypeScript & Rust Books in Bangla | ${SITE_NAME}`,
+    description: 'Read three free programming books in Bangla: a JavaScript OOP guide, a TypeScript book from fundamentals to advanced types, and a Rust translation covering ownership and borrowing.',
+    image: shareCard('books', 'Free programming books in Bangla: JavaScript OOP, TypeScript, and Rust'),
   },
   web: {
     path: '/website-development',

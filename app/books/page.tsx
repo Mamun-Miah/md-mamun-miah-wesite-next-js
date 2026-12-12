@@ -3,7 +3,7 @@ import { pageMetadata, pages, siteUrl } from '@/lib/seo';
 import { WEBSITE_ID } from '@/lib/schema';
 import StructuredData from '../components/StructuredData';
 
-const title = 'JavaScript OOP & Rust Books in Bangla';
+const title = 'JavaScript, TypeScript & Rust Books in Bangla';
 const pageUrl = siteUrl(pages.books.path);
 const { description } = pages.books;
 
@@ -25,6 +25,22 @@ const books = [
     href: 'https://jsbook.mamundev.com',
     domain: 'jsbook.mamundev.com',
     linkLabel: 'Read the JavaScript OOP Book',
+  },
+  {
+    title: 'TypeScript Book Bangla',
+    category: 'TypeScript / Bangla Guide',
+    mark: 'TS',
+    accentClasses: 'bg-[#3178c6] text-white',
+    description:
+      'A complete Bangla book on TypeScript, from primitives, interfaces, and generics to conditional types, runtime validation, and production projects. Learn how to add type safety to JavaScript with practical, real-world examples.',
+    highlights: [
+      '40 lessons across 8 parts, from fundamentals to type engineering',
+      'Exercises, quizzes, and three production projects',
+      'Light and dark themes with adjustable text size',
+    ],
+    href: 'https://typescript-bangla-book.mamundev.com',
+    domain: 'typescript-bangla-book.mamundev.com',
+    linkLabel: 'Read the TypeScript Book in Bangla',
   },
   {
     title: 'Rust Book Bangla',
@@ -84,14 +100,14 @@ export default function BooksPage() {
             {title}
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-200 sm:text-xl">
-            Learn JavaScript object-oriented programming and Rust with two free online books in Bangla.
+            Learn JavaScript object-oriented programming, TypeScript, and Rust with three free online books in Bangla.
             Read the explanations in Bangla and follow along with code examples at your own pace.
           </p>
         </div>
       </section>
 
       <section aria-label="Book collection" className="bg-gradient-to-b from-[#afc2d3]/10 to-transparent px-5 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {books.map((book) => (
             <article key={book.href} className="flex min-w-0 flex-col rounded-[2rem] border border-slate-100 bg-white p-6 shadow-lg sm:p-7 lg:rounded-[2.5rem] lg:p-8">
               <div className="mb-6 flex items-center gap-4">
